@@ -1,7 +1,11 @@
 {
     "name": "hnhdigital-os/laravel-frontend-asset-pack",
     "description": "Asset pack that uses hnhdigital-os/laravel-frontend-assets-loader",
-    "keywords": ["laravel","assets", "frontend"],
+    "keywords": [
+        "laravel",
+        "assets",
+        "frontend"
+    ],
     "license": "MIT",
     "authors": [
         {
@@ -14,8 +18,8 @@
         "hnhdigital-os/laravel-frontend-asset-loader": "^4.0"
     },
     "require-dev": {
-        "illuminate/database": "^9.21|^10.0",
-        "orchestra/testbench": "^7.0|^8.0",
+        "illuminate/database": "^9.21|^10.0|^11.0|^12.0|^13.0",
+        "orchestra/testbench": "^7.0|^8.0|^9.0|^10.0|^11.0",
         "phpunit/phpunit": "^9.3"
     },
     "autoload": {
